@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Suganth M | Backend Developer</title>
+
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+<main>
+
+<!-- ================= SIDEBAR ================= -->
+<aside class="sidebar" data-sidebar>
+
+  <div class="sidebar-info">
+    <figure class="avatar-box">
+      <img src="./assets/images/my-avatar.png" alt="Suganth M" width="80">
+    </figure>
+
+    <div class="info-content">
+      <h1 class="name">Suganth M</h1>
+      <p class="title">Backend Developer</p>
+    </div>
+
+    <button class="info_more-btn" data-sidebar-btn>
+      <span>Show Contacts</span>
+      <ion-icon name="chevron-down"></ion-icon>
+    </button>
+  </div>
+
+  <div class="sidebar-info_more">
+    <ul class="contacts-list">
+
+      <li class="contact-item">
+        <div class="icon-box"><ion-icon name="mail-outline"></ion-icon></div>
+        <div class="contact-info">
+          <p class="contact-title">Email</p>
+          <a href="mailto:itzsuganth@gmail.com" class="contact-link">
+            itzsuganth@gmail.com
+          </a>
+        </div>
+      </li>
+
+      <li class="contact-item">
+        <div class="icon-box"><ion-icon name="phone-portrait-outline"></ion-icon></div>
+        <div class="contact-info">
+          <p class="contact-title">Mobile</p>
+          <a href="tel:+919087831003" class="contact-link">
+            +91 90878 31003
+          </a>
+        </div>
+      </li>
+
+      <li class="contact-item">
+        <div class="icon-box"><ion-icon name="calendar-outline"></ion-icon></div>
+        <div class="contact-info">
+          <p class="contact-title">DOB</p>
+          <time datetime="2004-01-01">18/10/2005</time>
+        </div>
+      </li>
+
+      <li class="contact-item">
+        <div class="icon-box"><ion-icon name="location-outline"></ion-icon></div>
+        <div class="contact-info">
+          <p class="contact-title">Location</p>
+          <address>Chennai, India</address>
+        </div>
+      </li>
+
+    </ul>
+
+    <ul class="social-list">
+      <li class="social-item">
+        <a href="https://www.linkedin.com/in/imsuganth" class="social-link"><ion-icon name="logo-linkedin"></ion-icon></a>
+      </li>
+      <li class="social-item">
+        <a href="https://github.com/suganth-here" class="social-link"><ion-icon name="logo-github"></ion-icon></a>
+      </li>
+    </ul>
+  </div>
+</aside>
+
+<!-- ================= MAIN CONTENT ================= -->
+<div class="main-content">
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <ul class="navbar-list">
+    <li class="navbar-item">
+      <button class="navbar-link active" data-nav-link>About</button>
+    </li>
+    <li class="navbar-item">
+      <button class="navbar-link" data-nav-link>Resume</button>
+    </li>
+    <li class="navbar-item">
+      <button class="navbar-link" data-nav-link>Portfolio</button>
+    </li>
+    <li class="navbar-item">
+      <button class="navbar-link" data-nav-link>Contact</button>
+    </li>
+  </ul>
+</nav>
+
+<!-- ================= ABOUT ================= -->
+<article class="about active" data-page="about">
+  <header><h2 class="h2 article-title">About Me</h2></header>
+
+  <section class="about-text">
+    <p>
+      Electronics and Communication Engineering undergraduate (2027) student who is exploring software development alongside core engineering concepts. I enjoy understanding how systems work
+    </p>
+    <p>
+      My primary exposure is in backend development, where I work with databases, APIs, and REST-based architectures. I like building server-side logic, designing simple data models, and understanding request–response flows rather than just using tools blindly. Alongside this, I regularly practice data structures and algorithms to improve logical thinking and write cleaner, more efficient code.
+    </p>
+    <p>
+      Coming from an ECE background, I also have an interest in electronics, sensing systems, and the intersection of hardware and software in real-world applications. I prefer hands-on learning and believe in building things step by step to strengthen fundamentals rather than rushing into complex abstractions.
+    </p>
+    <p>
+      I am currently focused on improving my core technical skills, gaining clarity in system thinking, and working on practical projects that help me grow as an engineer.
+    </p>
+
+  </section>
+
+  <section class="service">
+    <h3 class="h3 service-title">What I'm Doing</h3>
+
+    <ul class="service-list">
+      <li class="service-item">
+        <div class="service-content-box">
+          <h4 class="h4 service-item-title">Backend Development</h4>
+          <p class="service-item-text">Django, REST APIs, SQL</p>
+        </div>
+      </li>
+
+      <li class="service-item">
+        <div class="service-content-box">
+          <h4 class="h4 service-item-title">Embedded & IoT</h4>
+          <p class="service-item-text">ESP32, Arduino, Sensors</p>
+        </div>
+      </li>
+
+      <li class="service-item">
+        <div class="service-content-box">
+          <h4 class="h4 service-item-title">Problem Solving</h4>
+          <p class="service-item-text">DSA & Logical Thinking</p>
+        </div>
+      </li>
+    </ul>
+  </section>
+</article>
+
+<!-- ================= RESUME ================= -->
+<article class="resume" data-page="resume">
+  <header><h2 class="h2 article-title">Resume</h2></header>
+
+  <!--download resume -->
+  <header class="resume-header">
+  <h2 class="h3">Download Resume</h2>
+
+  <a href="./assets/SUGANTH.pdf" 
+     class="resume-download-btn" 
+     download>
+    <ion-icon name="download-outline"></ion-icon>
+    Download Resume
+  </a>
+</header>
+
+  <!-- Education -->
+  <section class="timeline">
+    <div class="title-wrapper">
+      <div class="icon-box"><ion-icon name="book-outline"></ion-icon></div>
+      <h3 class="h3">Education</h3>
+    </div>
+
+    <ol class="timeline-list">
+      <li class="timeline-item">
+        <h4 class="h4 timeline-item-title">SRM Institute of Science and Technology</h4>
+        <span>2023 — 2027</span>
+        <p class="timeline-text">
+          B.Tech Electronics and Communication Engineering<br>
+          CGPA: 9.07 / 10
+        </p>
+      </li>
+
+      <li class="timeline-item">
+        <h4 class="h4 timeline-item-title">URC Palaniammal Matric Hr. Sec. School</h4>
+        <span>2021 — 2023</span>
+        <p class="timeline-text">
+          Higher Secondary (Class XII)<br>
+          Percentage: 85.33%
+        </p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- Experience -->
+  <section class="timeline">
+    <div class="title-wrapper">
+      <div class="icon-box"><ion-icon name="briefcase-outline"></ion-icon></div>
+      <h3 class="h3">Experience</h3>
+    </div>
+
+    <ol class="timeline-list">
+      <li class="timeline-item">
+        <h4 class="h4 timeline-item-title">Student Intern — NIOT</h4>
+        <span>Jun 2025 — Jul 2025</span>
+        <p class="timeline-text">
+          IoT-based battery switching and monitoring system using ESP32 and sensors.
+        </p>
+      </li>
+
+      <li class="timeline-item">
+        <h4 class="h4 timeline-item-title">Web Developer Intern — Prodigy</h4>
+        <span>Feb 2025 — Mar 2025</span>
+        <p class="timeline-text">
+          Backend development, database operations, REST APIs.
+        </p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- Skills -->
+  <section class="skill">
+    <h3 class="h3 skills-title">My Skills</h3>
+
+    <ul class="skills-list content-card">
+      <li class="skills-item">
+        <div class="title-wrapper"><h5 class="h5">Python</h5><data value="80">80%</data></div>
+        <div class="skill-progress-bg"><div class="skill-progress-fill" style="width:80%"></div></div>
+      </li>
+
+      <li class="skills-item">
+        <div class="title-wrapper"><h5 class="h5">Django / REST APIs</h5><data value="75">75%</data></div>
+        <div class="skill-progress-bg"><div class="skill-progress-fill" style="width:75%"></div></div>
+      </li>
+
+      <li class="skills-item">
+        <div class="title-wrapper"><h5 class="h5">SQL</h5><data value="70">70%</data></div>
+        <div class="skill-progress-bg"><div class="skill-progress-fill" style="width:70%"></div></div>
+      </li>
+
+      <li class="skills-item">
+        <div class="title-wrapper"><h5 class="h5">ESP32 / Arduino</h5><data value="75">75%</data></div>
+        <div class="skill-progress-bg"><div class="skill-progress-fill" style="width:75%"></div></div>
+      </li>
+    </ul>
+  </section>
+
+  <!-- Certifications -->
+  <section class="timeline">
+    <div class="title-wrapper">
+      <div class="icon-box"><ion-icon name="ribbon-outline"></ion-icon></div>
+      <h3 class="h3">Certifications</h3>
+    </div>
+
+    <ol class="timeline-list">
+      <li class="timeline-item">
+        <h4 class="h4 timeline-item-title">Machine Learning with Python</h4>
+        <span>Cognitive Class</span>
+      </li>
+
+      <li class="timeline-item">
+        <h4 class="h4 timeline-item-title">Python Programming</h4>
+        <span>HackerRank</span>
+      </li>
+
+      <li class="timeline-item">
+        <h4 class="h4 timeline-item-title">Digital Logic Design</h4>
+        <span>Udemy</span>
+      </li>
+
+      <li class="timeline-item">
+        <h4 class="h4 timeline-item-title">Design Thinking</h4>
+        <span>NPTEL</span>
+      </li>
+    </ol>
+  </section>
+
+</article>
+
+<!-- ================= PORTFOLIO ================= -->
+<article class="portfolio" data-page="portfolio">
+  <header><h2 class="h2 article-title">Projects</h2></header>
+
+  <ul class="project-list">
+    <li class="project-item active">
+      <a href="https://github.com/suganth-here/NIOT-Internship">
+        <figure class="project-img">
+          <img src="./assets/images/project-1.jpg" alt="">
+        </figure>
+        <h3 class="project-title">Smart Battery Switching & Monitoring</h3>
+        <p class="project-category">ESP32 • IoT</p>
+      </a>
+    </li>
+
+    <li class="project-item active">
+      <a href="#">
+        <figure class="project-img">
+          <img src="./assets/images/project-2.png" alt="">
+        </figure>
+        <h3 class="project-title">Driver Alert System</h3>
+        <p class="project-category">Arduino • Sensors</p>
+      </a>
+    </li>
+
+        <li class="project-item active">
+      <a href="https://suganth-here.github.io/to-do-list/">
+        <figure class="project-img">
+          <img src="./assets/images/project-2.png" alt="">
+        </figure>
+        <h3 class="project-title">TO DO LIST</h3>
+        <p class="project-category">Web Development</p>
+      </a>
+    </li>
+
+        <li class="project-item active">
+      <a href="https://suganth-here.github.io/rock-paper-scissor-game/">
+        <figure class="project-img">
+          <img src="./assets/images/project-2.png" alt="">
+        </figure>
+        <h3 class="project-title">Rock Paper Scissor Game</h3>
+        <p class="project-category">Web Development</p>
+      </a>
+    </li>
+
+        <li class="project-item active">
+      <a href="landing-page-for-a-finance-owner">
+        <figure class="project-img">
+          <img src="./assets/images/project-2.png" alt="">
+        </figure>
+        <h3 class="project-title">A Simple Landing Page</h3>
+        <p class="project-category">Web Development</p>
+      </a>
+    </li>
+
+
+
+ 
+  </ul>
+</article>
+
+<!-- ================= CONTACT ================= -->
+<article class="contact" data-page="contact">
+  <header><h2 class="h2 article-title">Contact</h2></header>
+
+  <section class="contact-form">
+    <h3 class="h3 form-title">Contact Form</h3>
+
+    <form class="form" data-form>
+      <div class="input-wrapper">
+        <input type="text" class="form-input" placeholder="Full Name" data-form-input required>
+        <input type="email" class="form-input" placeholder="Email" data-form-input required>
+      </div>
+
+      <textarea class="form-input" placeholder="Message" data-form-input required></textarea>
+
+      <button class="form-btn" type="submit" data-form-btn disabled>
+        <ion-icon name="paper-plane"></ion-icon>
+        <span>Send Message</span>
+      </button>
+    </form>
+  </section>
+</article>
+
+</div>
+</main>
+
+<script src="./assets/js/script.js"></script>
+<script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+</html>
